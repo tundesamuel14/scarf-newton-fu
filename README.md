@@ -15,3 +15,13 @@ cd scarf-newton-fu
 pip install -r requirements.txt
 export KAGGLE_USERNAME="your_kaggle_username" KAGGLE_KEY="your_kaggle_api_key"
 python run_benchmark.py
+
+
+## Citation
+If you use this benchmark in your research, please cite:
+```bibtex
+@article{scarf_newton_fu_2026,
+  title={SCARF-Newton-FU: Decoupled Self-Supervised Representations and Warm-Started Second-Order Federated Unlearning in Cross-Silo Financial Networks},
+  author={[Your Full Name]},
+  year={2026}
+}
